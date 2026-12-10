@@ -13,7 +13,7 @@ canonicalUrl: https://www.cafelua.com/{locale}/desk/20261210-ai-startup-era
 
 ## 세 번의 창업
 
-하네스북 서두에도 적었지만, 나는 어릴 때부터 AI, 사람과 대화하는 기계를 만들고 싶었다. 그 꿈으로 컴퓨터과학을 전공했고, SW 개발자로 시작해 포털의 인터넷 서비스 기획자와 웹툰 PD를 거쳐 SW 산업을 고민하는 정부기관에서도 일했다.
+내가 쓴 책 [『하네스 엔지니어링: Re:제로부터 시작하는 AI 소프트웨어 공학』](https://wikidocs.net/book/20530) 서문에도 적었지만, 나는 어릴 때부터 AI, 사람과 대화하는 기계를 만들고 싶었다. 그 꿈으로 컴퓨터과학을 전공했고, SW 개발자로 시작해 포털의 인터넷 서비스 기획자와 웹툰 PD를 거쳐 SW 산업을 고민하는 정부기관에서도 일했다.
 
 2017년에 첫 창업을 했고, 2025년에 폐업했다. 이후 한 번의 공동창업을 거쳐 2026년 3월에 다시 창업했고, 지금 또 한 번 데스밸리를 건너고 있다.
 
@@ -119,20 +119,20 @@ AI로 만든 제안서와 IR을 던지고, AI로 평가하고, 서로 AI를 사�
 
 여기까지 읽어 주신 분께 부탁드립니다. 나이아 스튜디오와 브릿지는 개발 막바지라 아직 불안정한 곳이 있지만, 지금도 쓸 수 있습니다. 이런 저를 위해 나이아랜드에 가입해 관심 한 푼 보태 주시면 감사하겠습니다.
 
-[https://www.naia.land](https://www.naia.land)
-
 ![프로그램의 완성 과정](/desk/20261210-ai-startup-era/program-completion-process.png)
 
 (출처: [Sandra and Woo #430 「Software Engineering, Now With Cats!」](https://www.sandraandwoo.com/2012/11/19/0430-software-engineering-now-with-cats/), Oliver Knörzer 글·Powree 그림, 2012. 위 그림은 한국어 번역본)
 
 ![글로벌 AI 에이전트 4축 비교: 빅테크 폐쇄형, Pickle, Aside, Naia](/desk/20261210-ai-startup-era/naia-agent-landscape-20261209.jpg)
 
+[https://www.naia.land](https://www.naia.land)
+
 <!-- en -->
 December 10, 2026. It has been a while, so I decided to write something raw, without any help from AI.
 
 ## Three Startups
 
-I mentioned this at the start of the Harness Book, but ever since I was a kid I wanted to build AI: a machine you can talk to like a person. That dream led me to study computer science. I started as a software developer, worked as an internet service planner at a portal and as a webtoon PD, and then spent time at a government agency that thinks about the software industry.
+I mentioned this in the preface of my book, [*Harness Engineering for AI Agents: Re:Zero, Starting AI Software Engineering from Zero*](https://leanpub.com/naia-harness), but ever since I was a kid I wanted to build AI: a machine you can talk to like a person. That dream led me to study computer science. I started as a software developer, worked as an internet service planner at a portal and as a webtoon PD, and then spent time at a government agency that thinks about the software industry.
 
 I founded my first company in 2017 and closed it in 2025. After one co-founded venture, I started again in March 2026, and now I am crossing another valley of death.
 
@@ -238,10 +238,10 @@ Of course, I keep doubting whether this is just my confirmation bias, or whether
 
 To those of you who have read this far, I have a request. Naia Studio and Bridge are in the final stretch of development and still unstable in places, but you can use them right now. I'd be grateful if you'd join Naia Land and spare a small bit of attention for someone like me.
 
-[https://www.naia.land](https://www.naia.land)
-
 ![The process of completing a program](/desk/20261210-ai-startup-era/program-completion-process.png)
 
 (Source: [Sandra and Woo #430 "Software Engineering, Now With Cats!"](https://www.sandraandwoo.com/2012/11/19/0430-software-engineering-now-with-cats/), written by Oliver Knörzer and drawn by Powree, 2012. The image above is the Korean translation.)
 
 ![Global AI agent comparison on four axes: Big Tech closed, Pickle, Aside, Naia](/desk/20261210-ai-startup-era/naia-agent-landscape-20261209.jpg)
+
+[https://www.naia.land](https://www.naia.land)
